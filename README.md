@@ -25,6 +25,7 @@
 | [0682-baseball-game](https://github.com/sayanmondal-sm/leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0812-largest-triangle-area](https://github.com/sayanmondal-sm/leetcode/tree/main/0812-largest-triangle-area/) | Easy |
 | [0835-image-overlap](https://github.com/sayanmondal-sm/leetcode/tree/main/0835-image-overlap/) | Medium |
+| [0860-lemonade-change](https://github.com/sayanmondal-sm/leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [0867-transpose-matrix](https://github.com/sayanmondal-sm/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/sayanmondal-sm/leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/sayanmondal-sm/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -176,6 +177,7 @@
 | [0055-jump-game](https://github.com/sayanmondal-sm/leetcode/tree/main/0055-jump-game/) | Medium |
 | [0409-longest-palindrome](https://github.com/sayanmondal-sm/leetcode/tree/main/0409-longest-palindrome/) | Easy |
 | [0605-can-place-flowers](https://github.com/sayanmondal-sm/leetcode/tree/main/0605-can-place-flowers/) | Easy |
+| [0860-lemonade-change](https://github.com/sayanmondal-sm/leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sayanmondal-sm/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sayanmondal-sm/leetcode/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 ## Geometry
