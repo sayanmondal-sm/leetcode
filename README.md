@@ -46,6 +46,7 @@
 | [1584-min-cost-to-connect-all-points](https://github.com/sayanmondal-sm/leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1929-concatenation-of-array](https://github.com/sayanmondal-sm/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sayanmondal-sm/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2097-valid-arrangement-of-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2404-most-frequent-even-element](https://github.com/sayanmondal-sm/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/sayanmondal-sm/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sayanmondal-sm/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -216,6 +217,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/sayanmondal-sm/leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1192-critical-connections-in-a-network](https://github.com/sayanmondal-sm/leetcode/tree/main/1192-critical-connections-in-a-network/) | Hard |
 | [1971-find-if-path-exists-in-graph](https://github.com/sayanmondal-sm/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2097-valid-arrangement-of-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2596-check-knight-tour-configuration](https://github.com/sayanmondal-sm/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -459,6 +461,7 @@
 | [1192-critical-connections-in-a-network](https://github.com/sayanmondal-sm/leetcode/tree/main/1192-critical-connections-in-a-network/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/sayanmondal-sm/leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/sayanmondal-sm/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2097-valid-arrangement-of-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -521,4 +524,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/sayanmondal-sm/leetcode/tree/main/0056-merge-intervals/) | Medium |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
