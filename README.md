@@ -149,6 +149,7 @@
 | [0541-reverse-string-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/0541-reverse-string-ii/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/sayanmondal-sm/leetcode/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0709-to-lower-case](https://github.com/sayanmondal-sm/leetcode/tree/main/0709-to-lower-case/) | Easy |
+| [0796-rotate-string](https://github.com/sayanmondal-sm/leetcode/tree/main/0796-rotate-string/) | Easy |
 | [0831-masking-personal-information](https://github.com/sayanmondal-sm/leetcode/tree/main/0831-masking-personal-information/) | Medium |
 | [0856-score-of-parentheses](https://github.com/sayanmondal-sm/leetcode/tree/main/0856-score-of-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/sayanmondal-sm/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -619,6 +620,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0459-repeated-substring-pattern](https://github.com/sayanmondal-sm/leetcode/tree/main/0459-repeated-substring-pattern/) | Easy |
+| [0796-rotate-string](https://github.com/sayanmondal-sm/leetcode/tree/main/0796-rotate-string/) | Easy |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
