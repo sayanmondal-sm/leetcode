@@ -5,9 +5,7 @@ public:
         if(n == 1){
             return n;
         }
-        for(int i=0; i*i<=n; i++){
-            ans = i;
-        }
+        ans += std::sqrt(n);
         return ans;
     }
 };
