@@ -13,13 +13,13 @@ public:
     ListNode* deleteDuplicates(ListNode* head) {
         ListNode* temp = head;
 
-        while(head != NULL && head->next != NULL){
-            if(head->val == head->next->val){
-                head->next = head->next->next;
+        while(temp != NULL && temp->next != NULL){
+            if(temp->val == temp->next->val){
+                temp->next = temp->next->next;
             }else{
-                head = head->next;
+                temp = temp->next;
             }
         }
-        return temp;
+        return head;
     }
 };
