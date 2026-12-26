@@ -76,6 +76,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/sayanmondal-sm/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sayanmondal-sm/leetcode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sayanmondal-sm/leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/sayanmondal-sm/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/sayanmondal-sm/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
@@ -117,6 +118,7 @@
 | [2418-sort-the-people](https://github.com/sayanmondal-sm/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sayanmondal-sm/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sayanmondal-sm/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/sayanmondal-sm/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -226,6 +228,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sayanmondal-sm/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/sayanmondal-sm/leetcode/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sayanmondal-sm/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/sayanmondal-sm/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -311,6 +314,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sayanmondal-sm/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2596-check-knight-tour-configuration](https://github.com/sayanmondal-sm/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sayanmondal-sm/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/sayanmondal-sm/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
