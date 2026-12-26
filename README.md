@@ -58,6 +58,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sayanmondal-sm/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/sayanmondal-sm/leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1584-min-cost-to-connect-all-points](https://github.com/sayanmondal-sm/leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [1590-make-sum-divisible-by-p](https://github.com/sayanmondal-sm/leetcode/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sayanmondal-sm/leetcode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/sayanmondal-sm/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1929-concatenation-of-array](https://github.com/sayanmondal-sm/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
@@ -201,6 +202,7 @@
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sayanmondal-sm/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sayanmondal-sm/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1590-make-sum-divisible-by-p](https://github.com/sayanmondal-sm/leetcode/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/sayanmondal-sm/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2256-minimum-average-difference](https://github.com/sayanmondal-sm/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/sayanmondal-sm/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -222,6 +224,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/sayanmondal-sm/leetcode/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0645-set-mismatch](https://github.com/sayanmondal-sm/leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sayanmondal-sm/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1590-make-sum-divisible-by-p](https://github.com/sayanmondal-sm/leetcode/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/sayanmondal-sm/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2404-most-frequent-even-element](https://github.com/sayanmondal-sm/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/sayanmondal-sm/leetcode/tree/main/2418-sort-the-people/) | Easy |
