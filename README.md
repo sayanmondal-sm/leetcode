@@ -139,6 +139,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sayanmondal-sm/leetcode/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3870-count-commas-in-range](https://github.com/sayanmondal-sm/leetcode/tree/main/3870-count-commas-in-range/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/sayanmondal-sm/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,6 +178,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sayanmondal-sm/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/sayanmondal-sm/leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/sayanmondal-sm/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sayanmondal-sm/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -318,6 +320,7 @@
 | [2596-check-knight-tour-configuration](https://github.com/sayanmondal-sm/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sayanmondal-sm/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sayanmondal-sm/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sayanmondal-sm/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
