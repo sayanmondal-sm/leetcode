@@ -63,6 +63,7 @@
 | [1664-ways-to-make-a-fair-array](https://github.com/sayanmondal-sm/leetcode/tree/main/1664-ways-to-make-a-fair-array/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sayanmondal-sm/leetcode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/sayanmondal-sm/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/sayanmondal-sm/leetcode/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
 | [1929-concatenation-of-array](https://github.com/sayanmondal-sm/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sayanmondal-sm/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/sayanmondal-sm/leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -119,6 +120,7 @@
 | [1200-minimum-absolute-difference](https://github.com/sayanmondal-sm/leetcode/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sayanmondal-sm/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sayanmondal-sm/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/sayanmondal-sm/leetcode/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sayanmondal-sm/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2418-sort-the-people](https://github.com/sayanmondal-sm/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sayanmondal-sm/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
