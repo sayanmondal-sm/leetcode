@@ -47,6 +47,7 @@
 | [0905-sort-array-by-parity](https://github.com/sayanmondal-sm/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0912-sort-an-array/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
+| [0932-beautiful-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0932-beautiful-array/) | Medium |
 | [0941-valid-mountain-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0941-valid-mountain-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0994-rotting-oranges](https://github.com/sayanmondal-sm/leetcode/tree/main/0994-rotting-oranges/) | Medium |
@@ -149,6 +150,7 @@
 | [0672-bulb-switcher-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0812-largest-triangle-area](https://github.com/sayanmondal-sm/leetcode/tree/main/0812-largest-triangle-area/) | Easy |
 | [0836-rectangle-overlap](https://github.com/sayanmondal-sm/leetcode/tree/main/0836-rectangle-overlap/) | Easy |
+| [0932-beautiful-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0932-beautiful-array/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sayanmondal-sm/leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sayanmondal-sm/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2235-add-two-integers](https://github.com/sayanmondal-sm/leetcode/tree/main/2235-add-two-integers/) | Easy |
@@ -573,6 +575,7 @@
 | [0191-number-of-1-bits](https://github.com/sayanmondal-sm/leetcode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0912-sort-an-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0912-sort-an-array/) | Medium |
+| [0932-beautiful-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0932-beautiful-array/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
