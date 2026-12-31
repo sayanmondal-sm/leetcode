@@ -29,6 +29,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sayanmondal-sm/leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/sayanmondal-sm/leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/sayanmondal-sm/leetcode/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0605-can-place-flowers](https://github.com/sayanmondal-sm/leetcode/tree/main/0605-can-place-flowers/) | Easy |
@@ -489,10 +490,12 @@
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sayanmondal-sm/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sayanmondal-sm/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -504,6 +507,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/sayanmondal-sm/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/sayanmondal-sm/leetcode/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sayanmondal-sm/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0633-sum-of-square-numbers](https://github.com/sayanmondal-sm/leetcode/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0704-binary-search](https://github.com/sayanmondal-sm/leetcode/tree/main/0704-binary-search/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
@@ -574,6 +578,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/sayanmondal-sm/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0191-number-of-1-bits](https://github.com/sayanmondal-sm/leetcode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0912-sort-an-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0912-sort-an-array/) | Medium |
 | [0932-beautiful-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0932-beautiful-array/) | Medium |
 ## Binary Search Tree
@@ -679,6 +684,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sayanmondal-sm/leetcode/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -710,6 +716,7 @@
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0912-sort-an-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0912-sort-an-array/) | Medium |
 ## Radix Sort
 | Problem Name | Difficulty |
@@ -719,4 +726,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sayanmondal-sm/leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
