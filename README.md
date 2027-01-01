@@ -506,6 +506,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sayanmondal-sm/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sayanmondal-sm/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/sayanmondal-sm/leetcode/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0278-first-bad-version](https://github.com/sayanmondal-sm/leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sayanmondal-sm/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0633-sum-of-square-numbers](https://github.com/sayanmondal-sm/leetcode/tree/main/0633-sum-of-square-numbers/) | Medium |
@@ -730,4 +731,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0493-reverse-pairs](https://github.com/sayanmondal-sm/leetcode/tree/main/0493-reverse-pairs/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/sayanmondal-sm/leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
