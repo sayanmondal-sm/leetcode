@@ -6,11 +6,12 @@ public:
         int mx2 = -1;
         for(int i=0; i<n; i++){
             if(isdigit(s[i])){
-                if(s[i]-'0' > mx1){
+                int a = s[i]-'0';
+                if(a > mx1){
                     mx2 = mx1;
-                    mx1 = s[i]-'0';
-                }else if(s[i]-'0' > mx2 && s[i]-'0' < mx1){
-                    mx2 = s[i]-'0';
+                    mx1 = a;
+                }else if(a > mx2 && a < mx1){
+                    mx2 = a;
                 }
             }
                
