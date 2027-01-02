@@ -106,6 +106,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sayanmondal-sm/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/sayanmondal-sm/leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/sayanmondal-sm/leetcode/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0481-magical-string](https://github.com/sayanmondal-sm/leetcode/tree/main/0481-magical-string/) | Medium |
 | [0541-reverse-string-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/0541-reverse-string-ii/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/sayanmondal-sm/leetcode/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/sayanmondal-sm/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -176,6 +177,7 @@
 | [0389-find-the-difference](https://github.com/sayanmondal-sm/leetcode/tree/main/0389-find-the-difference/) | Easy |
 | [0409-longest-palindrome](https://github.com/sayanmondal-sm/leetcode/tree/main/0409-longest-palindrome/) | Easy |
 | [0459-repeated-substring-pattern](https://github.com/sayanmondal-sm/leetcode/tree/main/0459-repeated-substring-pattern/) | Easy |
+| [0481-magical-string](https://github.com/sayanmondal-sm/leetcode/tree/main/0481-magical-string/) | Medium |
 | [0482-license-key-formatting](https://github.com/sayanmondal-sm/leetcode/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/sayanmondal-sm/leetcode/tree/main/0520-detect-capital/) | Easy |
 | [0541-reverse-string-ii](https://github.com/sayanmondal-sm/leetcode/tree/main/0541-reverse-string-ii/) | Easy |
